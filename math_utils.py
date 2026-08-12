@@ -4,7 +4,13 @@ def es_par(n:int) -> bool:
     return (n % 2) == 0
     
         
-    
+def es_multiplo_de(n: int,m: int) ->bool:
+    """Devuelve Treu si 'n' es umúlyiplo de 'm'; en casocontrario, Flase. Un entero es multiplo del otro cuando el residuo es igual a 0"""
+    if(m == 0):
+        return False
+
+    return n % m == 0
+
 
    
 
